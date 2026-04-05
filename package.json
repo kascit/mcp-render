@@ -1,0 +1,28 @@
+{
+  "name": "@dhanur/mcp-render",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "An MCP server for interacting with the Render API",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "mcp",
+    "render",
+    "mcp-server"
+  ],
+  "author": "Dhanur",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.6.0",
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  }
+}
